@@ -1,0 +1,4 @@
+fastAPI
+pydantic
+uvicorn
+loguru

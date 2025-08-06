@@ -1,0 +1,20 @@
+USER
+UUID: str
+Username: str
+EmailID: str/email
+Password(hashed): str
+
+
+FILE
+FileID: int
+File: File
+File_name: str
+owner: User
+access_to: List[User]
+create_time: timestamp/int(unix)
+expiry_time: timestamp/int(unix)
+
+LOGS
+fileID: int
+uuid: str/int
+accessed_at: timestamp/int(unix)
